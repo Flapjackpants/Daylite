@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "dynamicbrightnesscontrols-gametest",
+	"version": "1.0.0",
+	"name": "Daylite Client GameTest",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"net.flapjackpants.dynamicbrightnesscontrols.gametest.BrightnessClientGameTest"
+		]
+	},
+	"depends": {
+		"dynamicbrightnesscontrols": "*"
+	}
+}

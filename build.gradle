@@ -30,6 +30,14 @@ fabricApi {
 	configureDataGeneration {
 		client = true
 	}
+	// src/gametest: launches the real client, run with ./gradlew runClientGameTest
+	configureTests {
+		createSourceSet = true
+		modId = "dynamicbrightnesscontrols-gametest"
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
+	}
 }
 
 dependencies {
