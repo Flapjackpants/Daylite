@@ -13,4 +13,4 @@ Mod Menu 22.0.0-rc.3 or newer is recommended for in-game configuration.
 
 ## Testing
 
-`./gradlew runClientGameTest` launches the real client and checks brightness on full and partial-height blocks.
+`./gradlew runClientGameTest` launches the real client and checks brightness on full and partial-height blocks, at night, in the Nether and End, and the config screen.
